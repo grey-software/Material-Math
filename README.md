@@ -1,6 +1,6 @@
 
 <div align="center">
-  <a href="https://www.material-math.grey.software" target="_blank">
+  <a href="https://github.com/grey-software/Material-Math" target="_blank">
     <img alt="Material Math Icon" width="100" src="https://github.com/grey-software/Material-Math/raw/master/logo.png">
   </a>
 </div>
